@@ -64,6 +64,31 @@ bun run build      # production build into dist/
 | `Del` / `Backspace` | Delete selected object or solid |
 | `Ctrl+Z` / `Ctrl+Y` (or `Ctrl+Shift+Z`) | Undo / redo |
 
+## Technologies
+
+- JavaScript (ES modules)
+- Vite 6
+- Three.js 0.170
+- Bun (test runner and package manager)
+- HTML and CSS (no framework)
+- localStorage for persistence
+
+## Live demo
+
+- GitHub Pages: https://mechsec90.github.io/cadbuddy/ (after Pages is enabled)
+- Freebuff (optional): https://cadbuddy-wvgc48.freebuff.site
+
+## Screenshots
+
+Screenshots are stored in `docs/screenshots/`.
+
+![CADBuddy 2D workspace](docs/screenshots/2d-workspace.png)
+![CADBuddy 3D workspace](docs/screenshots/3d-workspace.png)
+
+## Deployment
+
+See `DEPLOYMENT.md` for GitHub Pages and independent hosting steps.
+
 ## Project structure
 
 ```
