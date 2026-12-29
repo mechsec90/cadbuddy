@@ -10,7 +10,7 @@ This project is configured for GitHub Pages at `https://mechsec90.github.io/cadb
 4. The workflow `.github/workflows/deploy.yml` builds the app with Vite and deploys `dist/`.
 5. Wait for the workflow to finish, then open the Pages URL.
 
-The Vite `base` is set to `/cadbuddy/` in `vite.config.js`. Do not change it unless the repository name changes.
+The Vite `base` is set to `./` (relative) in `vite.config.js`. This lets the same build work at `/cadbuddy/` on GitHub Pages and at `/` on other hosts. Do not change it to an absolute path unless you only target one fixed path.
 
 ## Local build check
 
